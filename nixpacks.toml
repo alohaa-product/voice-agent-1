@@ -1,2 +1,2 @@
 [phases.setup]
-nixPkgs = ["ffmpeg"]
+nixPkgs = ["ffmpeg", "python312", "python312Packages.pip"]
